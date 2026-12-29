@@ -50,11 +50,11 @@ Add your images to an `images/` folder, then use:
 
 ## Getting Started
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git
-   cd <your-repo>
-   ```
+1. Clone the Repository
+ ```bash
+git clone https://github.com/Leaad2Dawood/SeabornScope-Exploratory-Data-Analysis-with-Python.git
+cd SeabornScope-Exploratory-Data-Analysis-with-Python
+ ```
 2. Install the dependencies:
    ```bash
    pip install pandas numpy matplotlib seaborn jupyter
