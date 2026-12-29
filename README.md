@@ -80,4 +80,4 @@ This notebook is for learning and practice. Visual patterns are starting points 
 
 **Muhammad Dawood**
 Learning toward Data Analytics, Data Science and Machine Learning.
-[LinkedIn](https://www.linkedin.com/in/<your-profile>)
+[LinkedIn](https://www.linkedin.com/in/lead2Dawood/>)
